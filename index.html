@@ -1,0 +1,78 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080d1b">
+<title>ARSH VPN</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;background:#080d1b;color:#fff;
+ font-family:Tahoma,Arial,sans-serif;
+ min-height:100vh;padding:25px 18px;
+}
+header{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:25px;font-weight:bold;color:#36e6d0}
+.status{color:#36e6d0;font-size:12px}
+main{max-width:480px;margin:55px auto 0;text-align:center}
+h1{font-size:35px;margin-bottom:12px}
+.subtitle{color:#9ba9bd;line-height:2}
+.panel{
+ background:#111c30;border:1px solid #263c59;
+ border-radius:24px;padding:25px;margin-top:35px;
+ box-shadow:0 15px 50px #0005;
+}
+.globe{font-size:65px;margin:10px}
+button,select{
+ width:100%;padding:16px;border-radius:13px;
+ border:1px solid #344d6b;background:#192942;
+ color:white;font-size:16px;margin-top:14px;
+}
+button{background:#087e83;font-weight:bold;cursor:pointer}
+#message{color:#36e6d0;font-size:13px;margin-top:18px}
+footer{color:#65758d;text-align:center;margin-top:55px;font-size:12px}
+</style>
+</head>
+<body>
+<header>
+ <div class="logo">⚡ ARSH VPN</div>
+ <div class="status">● ARSH NETWORK</div>
+</header>
+
+<main>
+ <h1>اتصال آزاد</h1>
+ <div class="subtitle">تجربه‌ای ساده و مدرن برای مدیریت اتصال اینترنت</div>
+
+ <section class="panel">
+  <div class="globe">🌐</div>
+  <h2>انتخاب موقعیت سرور</h2>
+
+  <select id="country">
+   <option value="Germany">🇩🇪 آلمان</option>
+   <option value="Netherlands">🇳🇱 هلند</option>
+   <option value="France">🇫🇷 فرانسه</option>
+   <option value="Turkey">🇹🇷 ترکیه</option>
+   <option value="Finland">🇫🇮 فنلاند</option>
+  </select>
+
+  <button onclick="connect()">بررسی سرور</button>
+  <div id="message">هنوز سروری متصل نشده است</div>
+ </section>
+</main>
+
+<footer>
+ARSH VPN © 2027 — ساخته شده برای ARSH
+</footer>
+
+<script>
+function connect(){
+ const country=document.getElementById("country");
+ document.getElementById("message").textContent=
+ "سرور انتخاب‌شده: "+country.options[country.selectedIndex].text+
+ " — برای اتصال واقعی باید سرور VPN پیکربندی شود.";
+}
+</script>
+</body>
+</html>
